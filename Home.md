@@ -1,5 +1,7 @@
 # [環境構築](https://github.com/ta-minato/spring-app/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
-
+- Git, Githubの設定
+- Eclipse プロジェクト インポート
+- Springの実行
 
 # 計画
 1. DockerでMySQL構築、接続
