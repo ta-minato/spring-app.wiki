@@ -1,1 +1,8 @@
-Welcome to the spring-app wiki!
+# [環境構築](https://github.com/ta-minato/spring-app/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
+
+# 計画
+1. DockerでMySQL構築、接続
+1. Springでの認証認可、ログイン実装
+1. アカウント作成、認可、ロール実装
+1. AWSのアカウント作成、インフラ構築
+1. アプリケーションのデプロイ
