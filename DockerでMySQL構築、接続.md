@@ -1,5 +1,5 @@
 # WSLとDockerのinstall
-https://zenn.dev/thyt_lab/articles/fee07c278fcaa8
+[WSL(Ubuntu)にDocker環境を構築する](https://zenn.dev/thyt_lab/articles/fee07c278fcaa8)
 
 # MySQL docker imageの取得
 
