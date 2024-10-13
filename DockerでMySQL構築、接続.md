@@ -3,6 +3,8 @@ https://zenn.dev/thyt_lab/articles/fee07c278fcaa8
 
 # MySQL docker imageの取得
 
+WSL上で実行
+
 imageの取得
 ```
 docker pull mysql:latest
