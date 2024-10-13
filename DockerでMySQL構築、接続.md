@@ -1,4 +1,5 @@
-# Dockerのinstall
+# WSLとDockerのinstall
+https://zenn.dev/thyt_lab/articles/fee07c278fcaa8
 
 # MySQL docker imageの取得
 
